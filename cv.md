@@ -67,7 +67,7 @@ Volunteer policy, advocacy and data work from 2016, before paid nonprofit data w
 - **Econometrics:** EViews, Python
 - **R (tidyverse, Bibliometrix):** data pipelines, tidy data, visualisation, bibliometric analysis
 - **Reproducible workflows:** git, renv, Python pipelines
-- **AI:** built BiblioPy, which uses LLM APIs to turn plain-English questions into SQL
+- **AI:** built BiblioQ, which uses LLM APIs to turn plain-English questions into SQL
 - **CRM and automation:** Salesforce, NationBuilder, Zapier, Power Automate
 - **Data management:** ETL design, data pipelines, system integrations, database architecture
 - **Research methods:** quantitative analysis, survey design, literature synthesis
