@@ -16,7 +16,7 @@ For a complete history, view my [CV](/cv) or visit my [LinkedIn profile](https:/
 
 ### **Macroeconomic and Research Mentoring**
 National Reserve Bank of Tonga, via DFAT-funded Australian Volunteers Program (Sep 2025 – Jun 2026)
-Mentored central bank research staff, led a methodological review of the headline inflation reference rate, assessment of various core inflation measures to Tonga's economy, and contributed to macroeconomic forecasting using the Quarterly Projection Model and Vector Autoregression analysis. Redesigned two national surveys, both approved by the Board of Governors. Worked alongside the IMF Technical Assistance team and ILO.
+Mentored central bank research staff, led a methodological review of the headline inflation reference rate, assessed the relevance of several core inflation measures to Tonga's economy, and contributed to macroeconomic forecasting using the Quarterly Projection Model and Vector Autoregression analysis. Redesigned two national surveys, both approved by the Board of Governors. Worked alongside the IMF Technical Assistance team and ILO.
 
 ### **Analysing the World Rate of Profit**  
 <img src="{{ '/assets/img/WRP.gif' | relative_url }}" alt="World Rate of Profit by Pooya Karambakhsh" class="float-right">
@@ -32,6 +32,7 @@ I also share ongoing commentary and analysis through [Think Hammerly](https://th
 <div style="margin-top: 2em; text-align: center;">
   <a href="https://thinkhammerly.wordpress.com" class="button">Explore Think Hammerly →</a>
 </div>
+
 ---
 
 ## **Technical & Engineering Projects**
@@ -56,9 +57,9 @@ Supervised an in‑situ laboratory team to oversee geotechnical design and const
 
 ---
 
-## **Data & Systems Project **
+## **Data & Systems Project**
 
-### **BiblioPy**
+### **BiblioQ**
 A Python app that imports Web of Science exports into SQLite and uses an LLM to answer plain-English questions, showing the SQL it runs.
 
 [View Code on GitHub →](https://github.com/pooya-karambakhsh/biblioq)
