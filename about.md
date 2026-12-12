@@ -16,7 +16,7 @@ I'm a political economist and data specialist. My work covers labour dynamics, e
 
 ## Background
 
-Most recently, I worked as a Macroeconomics and Research Mentor at the National Reserve Bank of Tonga (2025 to 2026), a volunteer role through the DFAT-funded Australian Volunteers Program, supporting capacity building in research and analysis. I have 12 years of research experience, volunteered in policy and advocacy from 2016 and have held paid nonprofit data roles since 2018.
+I'm currently a Data Systems Specialist at Just Reinvest NSW. Before that, I worked as a Macroeconomics and Research Mentor at the National Reserve Bank of Tonga (2025 to 2026), a volunteer role through the DFAT-funded Australian Volunteers Program, supporting capacity building in research and analysis. I have 12 years of research experience, volunteered in policy, advocacy and data from 2016 and have held paid nonprofit data roles since 2018.
 
 Since 2018 I've held data and systems roles at Just Reinvest NSW, The Australia Institute, Dress for Success, Save the Children Australia and Bobby Goldsmith Foundation. I’ve built data pipelines, integrations and automation, analysis and reporting, and the CRM systems behind them, and I get insights in front of executives and frontline staff alike, for programs serving disadvantaged communities.
 

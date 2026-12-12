@@ -45,7 +45,7 @@ Produced visualisations and technical reports for academic and industry audience
 
 ### **Horizontal Stress of Sandy Soils Using CPT**  
 <img src="{{ '/assets/img/CPT.png' | relative_url }}" alt="Cone Penetration Test in Sandy Soils by Pooya Karambakhsh" class="float-right">
-Sharif University of Technology, Tehran, Iran (MSc Research)
+Sharif University of Technology, Tehran, Iran (MSc Research, 2006-2008)
 Investigated the determination of in‑situ horizontal stress in sandy soils through calibration chamber experiments with Cone Penetration Tests (CPT). Developed and validated empirical relationships between cone tip resistance and the coefficient of earth pressure at rest (K₀), offering a more reliable method for estimating lateral stresses in cohesionless soils without the need for undisturbed sampling.
 <br><br>
 
@@ -56,7 +56,13 @@ Supervised an in‑situ laboratory team to oversee geotechnical design and const
 
 ---
 
-## **Data Systems & Consulting**
+## **Data & Systems Project **
+
+### **BiblioPy**
+A Python app that imports Web of Science exports into SQLite and uses an LLM to answer plain-English questions, showing the SQL it runs.
+
+[View Code on GitHub →](https://github.com/pooya-karambakhsh/biblioq)
+
 ### **Offline CRM**
 A local-first CRM (Python, Tkinter, SQLite) built to test what CRM implementation looks like when the constraint is "no cloud, no vendor, data never leaves the device." Adaptable to an organisation's specific schema or workflow. 
 

@@ -7,7 +7,7 @@ permalink: /cv/
 
 # Curriculum Vitae
 
-*Last updated November 2026*
+*Last updated December 2026*
 
 Political economist and data specialist based in Sydney. PhD in Political Economy from the University of Sydney, 12 years of research experience across macroeconomic analysis, political economy and international development, and paid nonprofit data work since 2018. Published in peer-reviewed journals on global labour and profit dynamics.
 
@@ -41,7 +41,7 @@ Across these roles: CRM design and implementation, ETL migration from legacy sys
 
 ### Policy and volunteering
 
-Volunteer policy and advocacy work from 2016, before paid nonprofit data work began in 2018.
+Volunteer policy, advocacy and data work from 2016, before paid nonprofit data work began in 2018.
 
 - **Policy Officer (Volunteer)**, African Sub-Sahara International Development Agency (ASSIDA), Sydney (Dec 2017 – Apr 2018).
 - **Researcher / Writer (Volunteer)**, All Together Now, Sydney (Jan – Jun 2017).
@@ -66,6 +66,8 @@ Volunteer policy and advocacy work from 2016, before paid nonprofit data work be
 - **Analysis and visualisation:** Python, R, SQL, Power BI, Tableau
 - **Econometrics:** EViews, Python
 - **R (tidyverse, Bibliometrix):** data pipelines, tidy data, visualisation, bibliometric analysis
+- **Reproducible workflows:** git, renv, Python pipelines
+- **AI:** built BiblioPy, which uses LLM APIs to turn plain-English questions into SQL
 - **CRM and automation:** Salesforce, NationBuilder, Zapier, Power Automate
 - **Data management:** ETL design, data pipelines, system integrations, database architecture
 - **Research methods:** quantitative analysis, survey design, literature synthesis
