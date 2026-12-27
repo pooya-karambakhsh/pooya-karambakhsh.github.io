@@ -1,0 +1,61 @@
+---
+layout: default
+title: Political economist and data specialist
+description: Political economist and data specialist in Sydney. Research on profitability and labour, and nonprofit data systems work since 2018.
+---
+
+# *Political economist and data specialist*
+
+--- 
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h2>Pooya Karambakhsh</h2>
+      <p>
+        I'm a political economist and data specialist. My research covers the world rate of profit and labour. Since 2018 I've worked in data roles for nonprofits, advocacy institutions and public bodies. 
+      </p>
+      <p><a href="/about" class="read-more">Read more about my background →</a></p>
+    </div>
+    <div class="hero-image">
+      <img src="./assets/img/headshot_friendly.png" alt="Pooya Karambakhsh">
+    </div>
+  </div>
+</section>
+
+# Explore My Work
+
+## [Economic Analysis](/economic)
+Research and publications on the world rate of profit, labour issues, and theories of capital accumulation, including peer‑reviewed work such as [*Measuring the World Rate of Profit: A Marxian Approach:*](https://doi.org/10.1177/04866134261420879) and [*The Powers of Australian Retail Workers*](https://doi.org/10.15173/glj.v11i2.4076) and my thesis [*Analysing the World Rate of Profit: A New Approach*](https://hdl.handle.net/2123/33517). My work combines historical data analysis with political economy frameworks to illuminate long‑term economic dynamics.
+
+---
+
+## [Portfolio](/portfolio)
+A selection of projects spanning economic research, data systems architecture, geotechnical research, and applied analytics: from analysing global profitability trends to numerical simulation of geotechnical phenomena, developing offline‑first CRMs, and delivering strategic reporting for mission‑driven organisations.
+
+---
+
+## Let’s Connect
+If you'd like to talk about my research or data work, get in touch.
+
+<br><br>
+<a href="/contact">Contact Me →</a>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pooya Karambakhsh",
+  "url": "https://pooya-karambakhsh.github.io",
+  "sameAs": [
+    "https://www.linkedin.com/in/pooya-karambakhsh",
+    "https://www.dianoetic.com.au"
+  ],
+  "jobTitle": "Economist, Data Strategist, Researcher",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Dianoetic"
+  }
+}
+</script>

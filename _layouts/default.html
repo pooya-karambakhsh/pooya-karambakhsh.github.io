@@ -1,0 +1,40 @@
+---
+
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  {% seo %}
+
+  {% if site.google_analytics and jekyll.environment == "production" %}
+    {% include analytics.html %}
+  {% endif %}
+
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      {% include header.html %}
+    </div>
+  </header>
+
+  <main class="site-content">
+    <div class="wrap">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      {% include footer.html %}
+    </div>
+  </footer>
+  <script src="/assets/js/menu.js"></script>
+</body>
+</html>
