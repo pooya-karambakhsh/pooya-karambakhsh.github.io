@@ -7,9 +7,6 @@ author:
   name: "Pooya Karambakhsh"
   email: pooya@dianoetic.com.au
 
-
-
-
 markdown: kramdown
 kramdown:
   input: GFM
@@ -21,6 +18,3 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-
-
-google_analytics: G-VHYW1JQDLQ  # replace with tracking ID
